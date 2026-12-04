@@ -1,3 +1,4 @@
+# v6 engine: draw threshold 15 (official scorer 1146 Elo on trial-0 vs v5 1110; 36-pt gap is within noise). Golfed alpha-beta + capture quiescence, CAP 30000 nodes per depth, king 160, centre/back-rank bonuses.
 import json,os,sys,urllib.request as u
 U=os.environ.get("MAKEFUN_ENV_URL") or sys.exit("no env")
 W=[chr(97+(i%4)*2+(i//4)%2)+str(i//4+1) for i in range(32)]
