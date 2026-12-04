@@ -56,7 +56,7 @@ T={};n=[0];C=30000;K=100000
 def S(b,s,d,a,e,c):
  n[0]+=1
  if n[0]>C: raise StopIteration
- if c>=20: return 0
+ if c>=15: return 0
  k=(tuple(b),s);t=T.get(k)
  if t and t[0]>=d:
   if t[2]==0: return t[1]
